@@ -1,25 +1,47 @@
-Master's research rough draft (will be finalized over the next two weeks)
+## Master's Research
+
+### Quadratic Hedging in a Generalized Rough Bergomi Model
+
+My master's research studies quadratic hedging in a multi-asset extension of the rough Bergomi model. The primary objective is to establish continuity of optimal hedging strategies with respect to observed price and variance histories in a non-Markovian, incomplete market.
+
+The project draws on continuous Gaussian disintegrations, stochastic analysis, quadratic hedging, Malliavin calculus, and path signature theory. The main results establish conditions under which optimal hedging strategies can be represented as continuous functions of observed histories and approximated using linear combinations of signature coordinates.
+
+**Rough draft (to be finalized over the next two weeks):**
+
 [Liam_McKelvey_MRP_Draft.pdf](https://github.com/user-attachments/files/35768276/Liam_McKelvey_MRP_Draft.pdf)
 
+## Current Course Research Projects
 
+The following projects will be posted once complete. They primarily involve reviewing and replicating existing research, with additional theoretical extensions, numerical experiments, or applications not considered by the original authors.
 
+1. **Quadratic Hedging Using Malliavin Calculus**
+2. **Neural Rough Differential Equations for Long Time Series**
+3. **Monte Carlo Tree Search for No-Limit Texas Hold'em**
 
-Some previous work:
+## Previous Course Research Projects
 
-1. In class research project for a graduate course on derivative pricing. Showed that the results of the lottery ticket hypothesis hold when applied to neural networks used to hedge derivatives. Implementation in JAX. Primary references:
+### 1. Hedging with Sparse Neural Networks
 
-    >Buehler, H., Gonon, L., Teichmann, J., & Wood, B. (2019). Deep hedging. Quantitative Finance, 19(8), 1271–1291. https://10.1080/14697688.2019.1571683
+Research project for a graduate course on derivative pricing. Investigated whether the results of the lottery ticket hypothesis extend to neural networks used for derivative hedging. The numerical results provided evidence that sparse, trainable subnetworks can achieve hedging performance comparable to that of their original dense networks.
 
-    >Frankle, J., & Carbin, M. (2018). The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks. https://doi.org/10.48550/arxiv.1803.03635
+Implementation in JAX.
 
-    [Paper PDF](https://github.com/user-attachments/files/29651454/paper.pdf)
-   
-    [Slides PDF](https://github.com/user-attachments/files/29651577/slides.pdf)
+**Primary references:**
 
-2. In class research project for a graduate course on Bayesian statistics. Reviewed, implementated and tested Bayesian filtering methods for solving ODES and sampling from SDEs. Implementation in JAX. Primary reference: 
+> Buehler, H., Gonon, L., Teichmann, J., & Wood, B. (2019). Deep hedging. *Quantitative Finance, 19*(8), 1271–1291. https://doi.org/10.1080/14697688.2019.1571683
 
-    >Yvann Le Fay. Simo Särkkä. Adrien Corenflos. "Modelling Pathwise Uncertainty of Stochastic Differential Equations Samplers via Probabilistic Numerics." Bayesian Anal. Advance Publication 1 - 24, 2025. https://doi.org/10.1214/25-BA1522
+> Frankle, J., & Carbin, M. (2018). The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks. https://doi.org/10.48550/arXiv.1803.03635
 
-    [Paper PDF](https://github.com/user-attachments/files/29651391/paper.pdf)
+[Paper PDF](https://github.com/user-attachments/files/29651454/paper.pdf) | [Slides PDF](https://github.com/user-attachments/files/29651577/slides.pdf)
 
-    [Slides PDF](https://github.com/user-attachments/files/29652208/presentation.pdf)
+### 2. Bayesian Filtering for Stochastic Differential Equations
+
+Research project for a graduate course on Bayesian statistics. Reviewed, implemented, and numerically investigated Bayesian filtering methods for solving ordinary differential equations and sampling from stochastic differential equations, with particular attention to the quantification of pathwise numerical uncertainty.
+
+Implementation in JAX.
+
+**Primary reference:**
+
+> Le Fay, Y., Särkkä, S., & Corenflos, A. (2025). Modelling Pathwise Uncertainty of Stochastic Differential Equations Samplers via Probabilistic Numerics. *Bayesian Analysis*, Advance Publication, 1–24. https://doi.org/10.1214/25-BA1522
+
+[Paper PDF](https://github.com/user-attachments/files/29651391/paper.pdf) | [Slides PDF](https://github.com/user-attachments/files/29652208/presentation.pdf)
