@@ -8,7 +8,8 @@ The project draws on continuous Gaussian disintegrations, stochastic analysis, q
 
 **Rough draft (to be finalized over the next two weeks):**
 
-[Draft PDF](https://github.com/user-attachments/files/35768276/Liam_McKelvey_MRP_Draft.pdf)
+[Draft PDF](https://github.com/user-attachments/files/35768695/Liam_McKelvey_MRP_Draft.pdf)
+
 
 ## Current Course Research Projects
 
