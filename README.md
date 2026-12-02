@@ -4,11 +4,11 @@
 
 My master's research studies quadratic hedging in a multi-asset extension of the rough Bergomi model. The primary objective is to establish continuity of optimal hedging strategies with respect to observed price and variance histories in a non-Markovian, incomplete market.
 
-The project draws on continuous Gaussian disintegrations, stochastic analysis, quadratic hedging, Malliavin calculus, and path signature theory. The main results establish conditions under which optimal hedging strategies can be represented as continuous functions of observed histories and approximated using linear combinations of signature coordinates.
+The project draws on continuous Gaussian disintegrations, stochastic analysis, quadratic hedging, Malliavin calculus, and rough path theory. The main results establish conditions under which optimal hedging strategies can be represented as continuous functions of observed histories and approximated using linear combinations of signature coordinates.
 
 **Rough draft (to be finalized over the next two weeks):**
 
-[Liam_McKelvey_MRP_Draft.pdf](https://github.com/user-attachments/files/35768276/Liam_McKelvey_MRP_Draft.pdf)
+[Draft PDF](https://github.com/user-attachments/files/35768276/Liam_McKelvey_MRP_Draft.pdf)
 
 ## Current Course Research Projects
 
@@ -16,7 +16,8 @@ The following projects will be posted once complete. They primarily involve revi
 
 1. **Quadratic Hedging Using Malliavin Calculus**
 2. **Neural Rough Differential Equations for Long Time Series**
-3. **Monte Carlo Tree Search for No-Limit Texas Hold'em**
+     
+4. **Monte Carlo Tree Search for No-Limit Texas Hold'em**
 
 ## Previous Course Research Projects
 
