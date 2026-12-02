@@ -1,6 +1,7 @@
-This site is a work in progress.
+Master's research rough draft (will be finalized over the next two weeks)
+[Liam_McKelvey_MRP_Draft.pdf](https://github.com/user-attachments/files/35768276/Liam_McKelvey_MRP_Draft.pdf)
 
-Current master's research (to be submitted for degree requirements) pertains to the use of rough path theory to model optimal hedging strategies for path dependent derivatives under rough volatility. I aim to show that, under a multi-asset generalization of existing rough-volatility models, the optimal hedge varies continuously with the path history. This continuity result provides theoretical justification for using signature kernels, and other signature-based machine learning methods, for the hedging of path-dependent derivatives in incomplete markets.
+
 
 
 Some previous work:
