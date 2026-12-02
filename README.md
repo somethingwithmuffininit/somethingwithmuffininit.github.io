@@ -15,9 +15,22 @@ The project draws on continuous Gaussian disintegrations, stochastic analysis, q
 The following projects will be posted once complete. They primarily involve reviewing and replicating existing research, with additional theoretical extensions, numerical experiments, or applications not considered by the original authors.
 
 1. **Quadratic Hedging Using Malliavin Calculus**
+
+   **Foundational reference:**
+
+   > Schweizer, M. (2001). A guided tour through quadratic hedging approaches. In *Handbooks in Mathematical Finance: Option Pricing, Interest Rates and Risk Management* (pp. 538–574). https://doi.org/10.1017/CBO9780511569708.016
+
 2. **Neural Rough Differential Equations for Long Time Series**
-     
-4. **Monte Carlo Tree Search for No-Limit Texas Hold'em**
+
+   **Primary reference:**
+
+   > Morrill, J., Salvi, C., Kidger, P., Foster, J., & Lyons, T. (2021). Neural Rough Differential Equations for Long Time Series. arXiv:2009.08295. https://arxiv.org/abs/2009.08295
+
+3. **Monte Carlo Tree Search for No-Limit Texas Hold'em**
+
+   **Primary reference:**
+
+   > Van den Broeck, G., Driessens, K., & Ramon, J. (2009). Monte-Carlo Tree Search in Poker Using Expected Reward Distributions. In *Advances in Machine Learning (ACML 2009)* (pp. 367–381). https://doi.org/10.1007/978-3-642-05224-8_28
 
 ## Previous Course Research Projects
 
