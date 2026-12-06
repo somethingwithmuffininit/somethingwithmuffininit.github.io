@@ -1,4 +1,3 @@
-
 ## Master's Research
 
 ### Quadratic Hedging in a Generalized Rough Bergomi Model
@@ -7,9 +6,9 @@ My master's research studies quadratic hedging in a multi-asset extension of the
 
 The project draws on continuous Gaussian disintegrations, stochastic analysis, quadratic hedging, Malliavin calculus, and rough path theory. The main results establish conditions under which optimal hedging strategies can be represented as continuous functions of observed histories and approximated using linear combinations of signature coordinates.
 
-**Rough draft (to be finalized over the next two weeks):**
+**Rough draft (to be updated once reviewed):**
 
-[Draft PDF](https://github.com/user-attachments/files/35768722/Liam_McKelvey_MRP_Draft.pdf)
+[Draft PDF](https://github.com/user-attachments/files/35925425/Liam_McKelvey_MRP_Draft.pdf)
 
 
 ## Current Course Research Projects
