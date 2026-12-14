@@ -7,10 +7,11 @@ My master's research studies quadratic hedging in a multi-asset extension of the
 
 The project draws on continuous Gaussian disintegrations, stochastic analysis, quadratic hedging, Malliavin calculus, and rough path theory. The main results establish conditions under which optimal hedging strategies can be represented as continuous functions of observed histories and approximated using linear combinations of signature coordinates.
 
-**Primary reference:**
+**Primary references:**
 
 > Bayer, C., Friz, P., & Gatheral, J. (2016). Pricing under rough volatility. Quantitative Finance, 16(6), 887–904. https://doi.org/10.1080/14697688.2015.1099717
-
+> Schweizer, M. (2001). A guided tour through quadratic hedging approaches. In *Handbooks in Mathematical Finance: Option Pricing, Interest Rates and Risk Management* (pp. 538–574). https://doi.org/10.1017/CBO9780511569708.016
+> Nualart, D. (2006). The Malliavin Calculus and Related Topics (2nd ed.). Springer. https://doi.org/10.1007/3-540-28329-3
 
 [Paper PDF](https://github.com/user-attachments/files/36296426/Liam_McKelvey_MRP_Draft.pdf)
 
