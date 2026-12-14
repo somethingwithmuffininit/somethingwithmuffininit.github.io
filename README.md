@@ -16,7 +16,7 @@ The following projects will be posted once complete. They primarily involve revi
 
 1. **Quadratic Hedging Using Malliavin Calculus**
 
-   **Foundational reference:**
+   **Primary reference:**
 
    > Schweizer, M. (2001). A guided tour through quadratic hedging approaches. In *Handbooks in Mathematical Finance: Option Pricing, Interest Rates and Risk Management* (pp. 538–574). https://doi.org/10.1017/CBO9780511569708.016
 
